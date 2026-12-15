@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Contact | Rana Rikhi Ram">お問い合わせ｜ラナ リキラム</title>
+<meta name="description" data-en-content="Send a message to Rana Rikhi Ram." content="ラナ リキラムへのお問い合わせフォーム。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body class="contact-page">
+<div class="controls">
+<button type="button" class="theme-switch" id="theme"></button>
+<div class="lang-switch" role="group" aria-label="言語 / Language">
+  <button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button>
+  <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+</div>
+</div>
+<header>
+  <div class="noren noren-ja" aria-hidden="true">
+    <span style="--i:0">お</span><span style="--i:1">問</span><span style="--i:2">い</span><span style="--i:3">合</span><span style="--i:4">わ</span><span style="--i:5">せ</span>
+  </div>
+  <div class="noren noren-en" aria-hidden="true">
+    <span style="--i:0">C</span><span style="--i:1">O</span><span style="--i:2">N</span><span style="--i:3">T</span><span style="--i:4">A</span><span style="--i:5">C</span><span style="--i:6">T</span>
+  </div>
+</header>
+<main class="wrap contact-grid">
+  <div>
+    <h1 data-en="Send me a message">お問い合わせ</h1>
+    <p data-en="For work inquiries, interviews or questions about my experience, please use this form. I will reply to the email address you enter.">お仕事のご相談、面談のご連絡、経歴へのご質問はこちらからお送りください。ご入力いただいたメールアドレスへ返信します。</p>
+    <p><a href="index.html" data-page data-en="Back to portfolio">ポートフォリオへ戻る</a></p>
+  </div>
+  <form id="mail-form">
+    <p class="field"><label for="name" data-en="Name (required)">お名前（必須）</label>
+      <input id="name" name="name" autocomplete="name" maxlength="100" required></p>
+    <p class="field"><label for="company" data-en="Company">会社名</label>
+      <input id="company" name="company" autocomplete="organization" maxlength="100"></p>
+    <p class="field"><label for="email" data-en="Email address (required)">メールアドレス（必須）</label>
+      <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></p>
+    <p class="field"><label for="message" data-en="Message (required)">メッセージ（必須）</label>
+      <textarea id="message" name="message" rows="8" maxlength="3000" required></textarea></p>
+    <p class="trap" aria-hidden="true"><label>Leave empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+    <button type="submit" class="send" data-en="Send message">送信する</button>
+    <p id="form-status" role="status"></p>
+  </form>
+</main>
+<footer><div class="wrap"><strong data-en="Rana Rikhi Ram">ラナ リキラム</strong><div id="contact"></div></div></footer>
+<script src="script.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
